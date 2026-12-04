@@ -50,7 +50,7 @@ def lengkapi_sisi(
   else:
     c = hitung_sisi_miring(a, b)
     info = f"Panjang sisi miring (c): {c:.5f}"
-    
+
   return a, b, c, info
 
 def proses_operasi(pilihan: str, a: float, b: float, c: float) -> str:
@@ -115,7 +115,7 @@ def jalankan_program() -> None:
     if len(mentah) != 3:
       print("Error: Masukkan tepat 3 angka yang dipisahkan spasi.")
       continue
-      
+
     try:
       a, b, c = map(float, mentah)
       hasil = proses_operasi(pilihan, a, b, c)
