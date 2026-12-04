@@ -1,6 +1,5 @@
 import math
 
-
 def hitung_sisi_miring(alas: float, tinggi: float) -> float:
   """Menghitung panjang sisi miring (c) menggunakan rumus Pythagoras."""
   return math.sqrt(alas**2 + tinggi**2)
