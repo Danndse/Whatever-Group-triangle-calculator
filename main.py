@@ -1,4 +1,3 @@
-
 import math
 
 def hitung_sisi_miring(alas: float, tinggi: float) -> float:
