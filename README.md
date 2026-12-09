@@ -71,6 +71,14 @@ Terima kasih! Program selesai.
 
 Limitations: Only right triangles are supported; solving for two unknown sides at once is not supported; floating-point values are formatted to five decimal places in CLI output.
 
+## Troubleshooting & Input Guide
+| Error Message | Cause | How to Fix |
+| :--- | :--- | :--- |
+| `Error: Masukkan tepat 3 angka yang dipisahkan spasi.` | Fewer or more than 3 values were entered. | Enter three numbers separated by spaces (for example, `3 4 -1`). |
+| `Error: Panjang sisi yang diketahui harus lebih besar dari 0.` | A known side was entered as `0` or a negative number other than `-1`. | Use positive numbers for known sides and `-1` only for the single unknown side. |
+| `Error: Masukkan tepat satu nilai -1 untuk sisi yang dicari.` | Operation `1` was selected without exactly one `-1` placeholder. | Replace the single unknown side (`a`, `b`, or `c`) with `-1`. |
+| `Error: Sisi miring harus lebih panjang dari sisi lainnya.` | The hypotenuse (`c`) is less than or equal to the base (`a`) or height (`b`). | Ensure the third number (`c`) is strictly larger than the other two sides. |
+
 ## Development Team
 | Name | Student ID | Role | Contribution |
 | :--- | :--- | :--- | :--- |
