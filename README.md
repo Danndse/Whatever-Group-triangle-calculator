@@ -15,7 +15,7 @@ A command-line Python application for calculating missing right-triangle sides, 
 
 ## How to Run
 ```bash
-git clone [https://github.com/Danndse/Whatever-Group-triangle-calculator.git](https://github.com/Danndse/Whatever-Group-triangle-calculator.git)
+git clone https://github.com/Danndse/Whatever-Group-triangle-calculator.git
 cd Whatever-Group-triangle-calculator
 python main.py
 ```
