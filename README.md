@@ -67,7 +67,7 @@ Terima kasih! Program selesai.
 | `3 4 -1` (Op `1`) | `Panjang sisi miring (c): 5.00000` | `Panjang sisi miring (c): 5.00000` |
 | `3 4 5` (Op `2`) | `Luas segitiga: 6.00000` | `Luas segitiga: 6.00000` |
 | `3 4 5` (Op `3`) | `Keliling segitiga: 12.00000` | `Keliling segitiga: 12.00000` |
-| `5 3 4` (Op `1`) | Error (hypotenuse not longest) | Error: Sisi miring harus lebih panjang dari sisi lainnya. |
+| `5 3 4` (Op `1`) | Error (hypotenuse not longest) | Error: Masukkan tepat satu nilai -1 untuk sisi yang dicari. |
 
 Limitations: Only right triangles are supported; solving for two unknown sides at once is not supported; floating-point values are formatted to five decimal places in CLI output.
 
